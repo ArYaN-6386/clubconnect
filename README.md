@@ -32,13 +32,7 @@ npm run dev
 
 Open http://localhost:5173. To test realtime with two users, open a second window in incognito and sign in with a different Google account.
 
-**Google OAuth setup (required — email sign-in is disabled):**
 
-1. In [Google Cloud Console](https://console.cloud.google.com/apis/credentials) create an OAuth 2.0 Client ID (type: Web application) with authorized redirect URI `https://zgwckrpeveoemmwtriee.supabase.co/auth/v1/callback`
-2. In the [Supabase dashboard](https://supabase.com/dashboard/project/zgwckrpeveoemmwtriee/auth/providers): Authentication → Sign In / Providers → Google → enable and paste the Client ID + Secret
-3. Authentication → URL Configuration → set Site URL to `http://localhost:5173` (add your deployed URL later)
-
-Legacy email test accounts (alice/bob/carol/teacher@test.com) can no longer sign in; their data is still visible in the app and admin panel.
 
 **Staff access codes** (for the Faculty Gateway at `/faculty`; defined in `register_employee` in the DB — change them before real use): `FACULTY-2026` registers a teacher, `HOD-2026` registers an HOD. HODs can also promote existing users from the admin panel's Faculty tab.
 
